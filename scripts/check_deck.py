@@ -91,7 +91,10 @@ def inspect(path, minimum=None, maximum=None):
             media = sorted({r['target'] for r in linked.values()
                             if r['type'].endswith('/image') and not r['external'] and r['target'] in names})
             for target in media:
-                digest = hashlib.sha256(package.read(target)).hexdigest()
+                image_bytes = package.read(target)
+                if not image_bytes:
+                    errors.append('Empty embedded image asset: ' + target)
+                digest = hashlib.sha256(image_bytes).hexdigest()
                 usage = image_usage.setdefault(digest, {'sha256': digest, 'parts': set(), 'slides': set()})
                 usage['parts'].add(target)
                 usage['slides'].add(index)
@@ -105,10 +108,13 @@ def inspect(path, minimum=None, maximum=None):
                 'declared_fonts_on_slide': fonts,
                 'hyperlink_targets': hyperlinks,
                 'image_parts': media,
+                'external_image_relationships': sum(r['type'].endswith('/image') and r['external'] for r in linked.values()),
             }
             report['slides'].append(item)
             if not item['text_characters']:
                 warnings.append('Slide %d: no native text; review intentional image-only/empty layout and inherited content' % index)
+            if item['external_image_relationships']:
+                warnings.append('Slide %d: external image links may not work offline; verify embedding for delivery' % index)
         report['reused_image_assets'] = [
             {'sha256': item['sha256'], 'parts': sorted(item['parts']), 'slides': sorted(item['slides'])}
             for item in image_usage.values() if len(item['slides']) > 1

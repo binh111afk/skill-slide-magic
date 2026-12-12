@@ -45,3 +45,15 @@ Nếu đầu ra có animation, kiểm tra trạng thái trình chiếu và trạ
 - Font, màu, mask, shadow, fade, framing và crop được kiểm tra thật; hiệu ứng có lý do, không lạm dụng.
 
 Không có yêu cầu “mỗi trang đều phải thật lạ”. Trang cần yên có thể yên; trang cần bất ngờ được phép dàn dựng mạnh. Cũng không lấy khả năng đọc làm lý do mặc định bỏ mọi thử nghiệm. Thiết kế và kiểm chứng để ý tưởng sáng tạo dùng được.
+
+## Chọn và loại bỏ thủ pháp trên bản render
+
+Một danh sách kỹ thuật không thay thế việc dàn dựng. Chọn giải pháp cho từng trang từ quan hệ nội dung, rồi xem nó có hoạt động với asset thật hay không:
+
+- **Quan hệ chính:** hình dáng, hướng nhìn, hành động, vật liệu hoặc không gian của chủ thể quyết định điểm đặt và tỷ lệ chữ ra sao? Nếu ảnh nào cũng thay vào được mà không cần dàn lại, trang có thể vẫn quá chung chung.
+- **Vai trò từng lớp:** tạm bỏ mặt trời, sóng, nét cong, vệt sáng hoặc nhãn phụ. Nếu bỏ đi mà ý tưởng và đường đọc không suy giảm, cân nhắc bỏ hẳn. Có thể giữ trang trí vì nhịp/cảm xúc, nhưng phải đánh giá phần nó đóng góp trên bản thật.
+- **Sự phối hợp:** cutout sắc cạnh + vùng glow + giấy hạt + dải vector không tự hợp nhau vì cùng palette. Kiểm tra hướng sáng, độ sắc, tỷ lệ, điểm tiếp xúc và logic lớp; giảm hoặc làm lại phần lệch.
+- **Nhịp cả bài:** đặt các bản render cạnh nhau. Hai ảnh khác nhau cùng được làm tối về bên phải rồi đặt cùng cụm tiêu đề/body vẫn có thể là một bố cục lặp. Đổi cách kể ở trang có vai trò khác; không cần thay tất cả bố cục yên bằng hiệu ứng mới.
+- **Typography:** thử chính từ có dấu với hình đã chọn; so weight, hình dáng, khoảng âm và điểm neo. Đứng/nghiêng hoặc đổi màu trong cùng họ chữ là lựa chọn hợp lệ, nhưng không dùng nó làm dấu hiệu sáng tạo duy nhất xuyên mọi trang.
+
+Vòng kiểm tra phải dựa trên ảnh render đọc được: ghi vấn đề quan sát thấy, sửa phần ảnh hưởng rồi mở lại. Không coi lời giải thích concept, ghi chú tự khen hay việc export thành công là bằng chứng thị giác. Nếu một thủ pháp phụ chưa giải quyết được, đơn giản hóa có chủ đích tốt hơn giữ một lớp dở dang. Trang số liệu vẫn cần đúng và rõ; thiết kế caption, nhãn và cách nhấn từ câu hỏi dữ liệu, không thêm họa tiết khiến số liệu sai hoặc khó so.

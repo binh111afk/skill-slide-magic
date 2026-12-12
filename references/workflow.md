@@ -1,5 +1,7 @@
 # Workflow chi tiết
 
+Workflow này triển khai entrypoint mới. Trước khi lập art direction, đọc [visual-calibration](visual-calibration.md), mở các ảnh mục tiêu và ví dụ lỗi. Đừng dùng ca giấy thủ công làm thẩm mỹ mặc định. Bản chỉ đạo, storyboard và PASS cấu trúc đều là phương tiện; ảnh render so với chuẩn thị giác mới quyết định có cần sửa concept hay không.
+
 ## 1. Đọc yêu cầu và audit mẫu
 
 Tách ba lớp: **nội dung phải có**, **thẩm mỹ mong muốn**, **ràng buộc thao tác**. Ví dụ 16 trang là quy mô; “nghệ nhưng không rối” là thẩm mỹ; chỉ sửa một slide và lưu bản sao là ràng buộc. Không dùng thẩm mỹ để bỏ nội dung hoặc sửa ngoài phạm vi.
@@ -18,6 +20,8 @@ Audit bằng điều nhìn thấy được:
 Không ghi chung chung “đẹp, premium, creative” mà thiếu cơ chế. Kết quả là một brief làm việc có đối tượng, mục đích, cấu trúc, ràng buộc và 3–5 đặc điểm thị giác có thể tái áp dụng.
 
 ## 2. Chọn hướng nghệ thuật
+
+Chọn hướng với asset và chữ thật. Thử hình dáng/weight/scale của từ có dấu ngay cạnh/chung với asset, xem silhouette và vùng đọc. Không chốt oval/vòm rồi tìm ảnh để lấp; frame và cutout là hai cách xử lý khác nhau. Một concept chỉ tốt trong mô tả nhưng render giống nhóm chưa đạt trong calibration thì cần thay trước khi mở rộng.
 
 Với đề mở, cân nhắc các hướng khác nhau khi cần như [style-selection-and-originality.md](style-selection-and-originality.md), rồi tự chọn hướng hợp nội dung và triển khai được cả bộ. Không cần một số lượng concept cố định hoặc bắt người dùng chọn khi họ đã giao quyền tự quyết. Đừng chọn giấy kem/serif chỉ vì ca minh họa dùng chúng. Tự do nghĩ cách dàn cảnh và tương tác chữ–hình theo [creative-composition.md](creative-composition.md).
 

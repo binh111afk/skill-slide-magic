@@ -1,5 +1,7 @@
 # Các cổng chất lượng
 
+Trước khi tự kết luận đạt, đặt bản render cạnh [calibration](visual-calibration.md). Bộ có nhiều ảnh thật, native text, cutout, bo góc, nguồn đầy đủ và không tràn chữ vẫn có thể chưa đạt mức dàn dựng. Nếu gần nhóm ví dụ chưa đạt, sửa ở cấp asset/type/composition; không chỉ thêm checklist hoặc tuyên bố “wow”.
+
 Không gộp tất cả vào một điểm số “wow”. Mỗi cổng có bằng chứng riêng. Một bộ có thể đúng cấu trúc nhưng vẫn rời rạc, hoặc đẹp nhưng sai nội dung.
 
 ## A. Đúng brief và phạm vi

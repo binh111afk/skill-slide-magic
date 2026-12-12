@@ -1,5 +1,11 @@
 # Dựng và xuất file dùng được
 
+## Ảnh trong editor chưa chứng minh ảnh có trong PPTX
+
+Một ca thử thực tế hiển thị ảnh đúng trên bản live nhưng xuất media rỗng khi dùng source path. Kiểm tra **chính file cuối**: mở lại, render và xem đủ trang; với PPTX có thể kiểm tra các image parts trong ZIP có dữ liệu thật. CRC hợp lệ vẫn có thể đi kèm một media part 0 byte. `scripts/check_deck.py` bắt media ảnh nhúng rỗng và cảnh báo link ảnh ngoài, nhưng không giải mã ảnh hay thay việc xem PowerPoint.
+
+Nếu backend xuất path thành media rỗng/link máy cục bộ, dùng API được hỗ trợ để nhúng byte ảnh (`blob`/`dataUrl` hoặc tương đương), giữ nguyên frame/crop/alt, xuất lại rồi kiểm tra. Không coi PNG preview thủ công là bằng chứng file PowerPoint đã đóng gói đủ hình. Đọc đúng API và kết quả export; không suy đoán tên field hoặc cố nhúng đường dẫn thành URI.
+
 ## Chuẩn bị công cụ
 
 Đọc skill trình chiếu và tài liệu backend có sẵn trong môi trường. Xác định hỗ trợ import, master/layout, text, image/crop, table, chart, font, hyperlink, export và render. Không chép đường dẫn runtime hoặc tên API từ máy khác. Nếu API trả job/download URL thay vì bytes, dùng đúng kết quả thực tế; không giả định export luôn trả Blob.

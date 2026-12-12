@@ -38,6 +38,8 @@ Skill hướng dẫn cách làm; khả năng tạo ảnh, tìm ảnh, tách nề
 ## Tài liệu
 
 - [Hướng dẫn chính](SKILL.md)
+- [Calibration bằng ảnh đạt–chưa đạt](references/visual-calibration.md)
+- [Dựng tài sản hình ảnh và typography thật](references/building-the-visual.md)
 - [Workflow chi tiết](references/workflow.md)
 - [Chọn phong cách và tránh rập khuôn](references/style-selection-and-originality.md)
 - [Thiết kế bìa](references/cover-design.md)
@@ -51,3 +53,5 @@ Skill hướng dẫn cách làm; khả năng tạo ảnh, tìm ảnh, tách nề
 `assets/` chứa ví dụ và ảnh tham khảo; đọc tài liệu để phân biệt mẫu tích cực với ví dụ lỗi. Không dùng bộ ví dụ như một template cố định.
 
 `scripts/check_deck.py` hỗ trợ kiểm tra cấu trúc PPTX; không thay thế việc xem ảnh render và đánh giá thiết kế.
+
+`assets/fonts/` chứa một số font OFL cùng giấy phép và nguồn để dùng trong dự án, không phải cặp font bắt buộc. `scripts/render_lettering.mjs` là helper tùy chọn để tạo SVG glyph outline khi renderer không giữ đúng font; đọc hướng dẫn dựng typography trước khi dùng. Nó dùng thư viện có sẵn trong môi trường, không tự cài font toàn cục hoặc phụ thuộc mới.

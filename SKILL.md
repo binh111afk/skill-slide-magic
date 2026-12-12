@@ -63,7 +63,11 @@ Nếu render vẫn gần nhóm **chưa đạt** hơn các mẫu mục tiêu, ti�
 
 Chỉ nhận xét thì không tự sửa; chỉ sửa một slide thì giữ những trang khác. Giữ nội dung/template bị khóa, QR và nguồn theo yêu cầu. Không bỏ thông tin bắt buộc hoặc trang khó để làm bài đẹp hơn.
 
-Tự chọn giữa ảnh người dùng, tìm ngoài, ImageGen và đồ họa native theo ý tưởng. Chủ động tìm/tạo tài sản cần thiết, không chỉ ghép hình học có sẵn. Ảnh tư liệu phải đúng chủ thể và credit; với cấu trúc cần chính xác, ưu tiên mask giữ pixel. Không sinh lại chi tiết rồi coi là chứng cứ. Không gen ảnh chứa toàn bộ chữ rồi gọi là slide chỉnh sửa được.
+**Ưu tiên tìm ảnh thật rồi dàn dựng, crop, tách nền và cắt ghép có chủ ý.** Xem ảnh người dùng và nguồn bên ngoài trước khi quyết định gen chủ thể chính, nhất là văn học, lịch sử, văn hóa, địa danh và con người. Ảnh thật cần được chọn theo góc nhìn, silhouette, hành động và vùng chữ để tham gia bố cục, không chỉ lấp một ô ảnh. Với nhân vật hư cấu, có thể dùng ảnh phim/sân khấu chuyển thể đã xác minh, ghi rõ tác phẩm chuyển thể và nguồn, không gọi đó là ảnh tư liệu của nhân vật ngoài đời.
+
+Gen tùy trường hợp: trang trí, chất liệu, cảnh ẩn dụ, chủ đề chủ đích minh họa, hoặc hình cần thiết mà không có ảnh phù hợp sau khi tìm. Không tự chuyển sang gen toàn bộ chỉ vì thuận tiện hay có công cụ. Không bắt buộc tách nền mọi ảnh: cảnh phim có quan hệ người–người hoặc vật–người thường nên giữ nguyên. Kết hợp ảnh thật, thành phần gen và native nếu chúng cùng phục vụ art direction. Ảnh tư liệu phải đúng chủ thể và credit; với cấu trúc cần chính xác, ưu tiên mask giữ pixel. Không sinh lại chi tiết rồi coi là chứng cứ. Không gen ảnh chứa toàn bộ chữ rồi gọi là slide chỉnh sửa được. Xem [chọn ảnh và cutout](references/image-sourcing-and-cutouts.md).
+
+Khi người dùng yêu cầu hiệu ứng, đọc [dựng chuyển động](references/motion-and-morph.md) **trước khi dựng storyboard**. Morph cần trạng thái liên tiếp của cùng đối tượng giữa hai trang; phối thêm hiệu ứng trong trang theo ý nghĩa và kiểm tra bằng trình chiếu/video, không chỉ render tĩnh.
 
 Thiếu công cụ gen vẫn có thể dùng ảnh thật/cutout/typography. Nếu không tách nền được, chọn concept nguyên ảnh tốt và nói rõ giới hạn. Không giả vờ đã gen, tạo alpha, thử Canva/PowerPoint hoặc kiểm tra QR.
 

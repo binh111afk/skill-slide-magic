@@ -50,6 +50,8 @@ Với trang số liệu, dùng [artful-data.md](artful-data.md): dữ liệu tr�
 
 File mở được; các ảnh đóng gói đủ; phần cần sửa còn native; chart khớp dữ liệu nhúng; link giữ đúng target; QR được giải mã nếu có; slide order đúng. Kiểm tra nền tảng đích khi có thể. Chỉ nói đã kiểm tra điều thật sự đã làm.
 
+Nếu yêu cầu hiệu ứng, theo [motion-and-morph](motion-and-morph.md): xác nhận đối tượng chung của từng cặp Morph, loại hiệu ứng và timing trong file cuối. Xem cả khung giữa chuyển cảnh bằng trình chiếu/video. Có tên `!!` hoặc tag Morph trong ZIP chưa chứng minh chuyển động đúng; PNG tĩnh không kiểm tra được ghost text, nhảy lớp hay đường đi che chữ.
+
 Có thể chạy `python scripts/check_deck.py deck.pptx --min-slides 15`. Xem warning như yêu cầu xem xét, không tự động coi là lỗi: một divider không có native text vẫn có thể có lý do. Script không đọc ý nghĩa hay chứng minh tính liên kết.
 
 ## G. Giao hàng

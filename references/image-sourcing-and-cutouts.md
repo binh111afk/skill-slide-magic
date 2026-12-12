@@ -2,11 +2,16 @@
 
 ## Chọn nhánh trước khi chọn ảnh
 
-Không có quy tắc phải gen hoặc phải search mọi lần. Chọn theo việc hình cần làm:
+**Ảnh thật là lựa chọn ưu tiên để khảo sát trước**, đặc biệt với văn học, lịch sử, văn hóa và chủ thể có thật. Tìm ảnh, xem bản gốc, thử crop/quan hệ với chữ rồi mới quyết định có cần gen. Đây là thứ tự ra quyết định, không bắt mọi bộ phải dùng ảnh thật nếu brief hoặc art direction cần minh họa. Gen phù hợp cho trang trí, vật liệu, ẩn dụ, thế giới minh họa chủ đích hoặc chỗ thiếu ảnh phù hợp; không mặc định gen lại chủ thể chính.
+
+Với văn học: nhân vật hư cấu không có ảnh đời thực. Ưu tiên ảnh sách/tác giả/bối cảnh liên quan hoặc ảnh phim, sân khấu chuyển thể đã xác minh. Ghi rõ ảnh từ tác phẩm chuyển thể nào, không nhầm cảnh phim với toàn bộ nội dung truyện và không giả ảnh gen thành ảnh phim. Giữ nguyên tương tác trong cảnh nếu tách người ra sẽ làm mất ý nghĩa, ví dụ Thị Nở trao bát cháo cho Chí. Chỉ tách nền khi nó giúp dàn dựng thật sự.
+
+Chọn theo việc hình cần làm:
 
 | Nhu cầu | Nhánh ưu tiên |
 | --- | --- |
 | Địa danh, nhân vật, hiện vật hay sản phẩm thật | Ảnh người dùng hoặc ảnh thật đã xác minh nguồn |
+| Nhân vật văn học hư cấu | Ảnh phim/sân khấu chuyển thể đúng nhân vật, ghi rõ nguồn và vai trò minh họa |
 | Cảnh ẩn dụ, chất liệu, thế giới minh họa riêng | Gen nếu công cụ hỗ trợ |
 | Hình học, đường dẫn, nhãn và dữ liệu | Đối tượng native |
 | Chủ thể cần chen lớp chữ hoặc ghép cảnh | Ảnh tách nền/cutout với alpha thật |

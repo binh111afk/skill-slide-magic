@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slide Magic"
+  short_description: "Thiết kế slide nghệ thuật có hình ảnh và bố cục liền mạch"
+  default_prompt: "Dùng $slide-magic để tự do sáng tạo bố cục hợp chủ đề, kết nối chữ–hình bằng thủ pháp có ý đồ, chọn font và ảnh phù hợp; giữ nội dung đọc rõ, khả năng chỉnh sửa và tránh rập khuôn/lặp hero."

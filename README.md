@@ -9,7 +9,7 @@ Không mặc định nền giấy, một bảng màu hay một bố cục cho m�
 Clone repository vào thư mục skill mà ứng dụng AI của bạn hỗ trợ. Ví dụ với Codex trên Windows:
 
 ```powershell
-git clone https://github.com/binh111afk/slide-magic.git "$env:USERPROFILE/.agents/skills/slide-magic"
+git clone https://github.com/binh111afk/skill-slide-magic.git "$env:USERPROFILE/.agents/skills/slide-magic"
 ```
 
 Nếu tải ZIP, giải nén và đặt thư mục chứa `SKILL.md` thành `slide-magic` trong thư mục skill của ứng dụng. Không để lồng thêm một cấp `slide-magic/slide-magic/`.
